@@ -20,6 +20,13 @@ bash dev-install.txt
 TBTKN=you bot token from BotFather
 TGADMIN=you telegram ID
 ```
+ 3.1 Optional. Create 2 DB instance with best DB corp https://cloud.mongodb.com and set to .env file (**REQUIRED**)
+
+```
+MONGO_URI=CONNECTON_URI
+MONGO_URI_OLD1=CONNECTON_URI_SECOND_INSTANCE
+```
+
 4. Get the multiple tokens from http://telegra.ph/api  and set to .env file (**REQUIRED**)
 
 ```
