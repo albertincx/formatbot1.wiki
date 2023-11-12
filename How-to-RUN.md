@@ -39,6 +39,9 @@ TGPHTOKEN_6=telegra.ph token
 
 ```
 MESSAGE_QUEUE="uri from cloudamqp"
+# you can set dev channel names for message queue
+TASKS_DEV=test1
+TASKS2_DEV=test2
 ```
 6. run
 
