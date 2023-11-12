@@ -32,7 +32,7 @@ MONGO_URI_OLD1=CONNECTON_URI_SECOND_INSTANCE
 ```
 TGPHTOKEN_0=telegra.ph token 
 TGPHTOKEN_1=telegra.ph token 
-...
+# ...
 TGPHTOKEN_6=telegra.ph token 
 ```
 5. Go to https://cloudamqp.com/ and get the URI, set MESSAGE_QUEUE to `.env` file (**REQUIRED**)
