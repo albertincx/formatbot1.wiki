@@ -4,7 +4,7 @@ Welcome to the formatbot1 wiki!
 1. clone the repo
 
 ```
-git clone  https://github.com/albertincx/formatbot1.git
+git clone https://github.com/albertincx/formatbot1.git
 cd formatbot1
 ```
 
@@ -35,13 +35,13 @@ TGPHTOKEN_1=telegra.ph token
 ...
 TGPHTOKEN_6=telegra.ph token 
 ```
-5. Go to https://cloudamqp.com/ and get the URI, set MESSAGE_QUEUE to .env file (**REQUIRED**)
+5. Go to https://cloudamqp.com/ and get the URI, set MESSAGE_QUEUE to `.env` file (**REQUIRED**)
 
 ```
-MESSAGE_QUEUE=uri from cloudamqp
+MESSAGE_QUEUE="uri from cloudamqp"
 ```
 6. run
 
 ```
-yarn dev or PORT=CUSTOM_PORT yarn dev
+yarn dev
 ```
