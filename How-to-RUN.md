@@ -35,7 +35,7 @@ TGPHTOKEN_1=telegra.ph token
 # ...
 TGPHTOKEN_6=telegra.ph token 
 ```
-5. Go to https://cloudamqp.com/ and get the URI, set MESSAGE_QUEUE to `.env` file (**REQUIRED**)
+## 5. Go to https://cloudamqp.com/ and get the URI, set MESSAGE_QUEUE to `.env` file (**REQUIRED**) 
 
 ```
 MESSAGE_QUEUE="uri from cloudamqp"
