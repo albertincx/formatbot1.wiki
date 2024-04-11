@@ -24,7 +24,7 @@ TGADMIN=you telegram ID
 
 ```
 MONGO_URI=CONNECTON_URI
-MONGO_URI_OLD1=CONNECTON_URI_SECOND_INSTANCE
+MONGO_URI_OLD=CONNECTON_URI_SECOND_INSTANCE
 ```
 
 4. Get the multiple tokens from http://telegra.ph/api  and set to .env file (**REQUIRED**)
